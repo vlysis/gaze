@@ -1,0 +1,12 @@
+[package]
+name = "gaze"
+version = "0.1.0"
+edition = "2021"
+description = "A fast, colorful disk space analyzer"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+jwalk = "0.8"
+colored = "2"
+terminal_size = "0.4"
+indicatif = "0.17"
